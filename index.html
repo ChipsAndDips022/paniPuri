@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Quiz 💘</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Password Gate -->
+    <div id="passwordGate" class="password-gate">
+        <div class="password-container">
+            <h1>To enter, please enter the password</h1>
+            <p class="password-hint">(Think Atiku, think Atiku, think Atiku1)</p>
+            <input type="password" id="passwordInput" placeholder="Enter password..." autofocus>
+            <button id="unlockBtn" class="btn unlock-btn">Unlock</button>
+            <p id="errorMsg" class="error-msg"></p>
+        </div>
+    </div>
+
+    <div class="quiz-container hidden" id="quizContainer">
+        <div class="quiz-card">
+            <!-- Progress Indicator -->
+            <div class="progress-section">
+                <div class="progress-text">Question <span id="currentQuestion">1</span> of 10</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- Question Display -->
+            <div class="question-section">
+                <h1 class="question-prompt" id="questionPrompt"></h1>
+                
+                <!-- Multiple Choice Options -->
+                <div id="mcqOptions" class="mcq-options hidden"></div>
+                
+                <!-- Text/Date/Number Input -->
+                <div id="textInputContainer" class="input-container hidden">
+                    <input type="text" id="textInput" class="quiz-input" placeholder="Type your answer..." autofocus>
+                </div>
+                
+                <div id="dateInputContainer" class="input-container hidden">
+                    <input type="text" id="dateInput" class="quiz-input" placeholder="MM/DD/YYYY" maxlength="10">
+                </div>
+                
+                <div id="numberInputContainer" class="input-container hidden">
+                    <input type="text" id="numberInput" class="quiz-input" placeholder="Enter number..." autofocus>
+                </div>
+                
+                <!-- Final Question Buttons -->
+                <div id="finalButtons" class="final-buttons hidden">
+                    <button id="yesBtn" class="btn btn-yes">Yes 💖</button>
+                    <button id="noBtn" class="btn btn-no">No 😶</button>
+                </div>
+                
+                <!-- Submit Button -->
+                <button id="submitBtn" class="btn btn-submit hidden">Submit</button>
+            </div>
+
+            <!-- Feedback Message -->
+            <div id="feedbackArea" class="feedback-area"></div>
+
+            <!-- Restart Button -->
+            <button id="restartBtn" class="btn btn-restart">Restart</button>
+        </div>
+    </div>
+
+    <!-- Success Overlay -->
+    <div id="successOverlay" class="success-overlay hidden">
+        <div class="success-content">
+            <h2>That's what I thought, I love you :)</h2>
+            <div class="hearts-container" id="heartsContainer"></div>
+            <div class="overlay-buttons">
+                <button id="closeOverlayBtn" class="btn btn-close">Close</button>
+                <button id="playAgainBtn" class="btn btn-play-again">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
